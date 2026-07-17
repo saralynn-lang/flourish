@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary — Deep Green */
+  --color-primary-50: #E8F5EE;
+  --color-primary-100: #C5E6D4;
+  --color-primary-200: #9ED3B8;
+  --color-primary-300: #72BF9B;
+  --color-primary-400: #4CAC81;
+  --color-primary-500: #1B5E3B;
+  --color-primary-600: #164B30;
+  --color-primary-700: #113825;
+  --color-primary-800: #0C2519;
+  --color-primary-900: #07120D;
+
+  /* Secondary — Warm Neutrals */
+  --color-secondary-50: #FBF8F4;
+  --color-secondary-100: #F5EDE3;
+  --color-secondary-200: #EDDFCE;
+  --color-secondary-300: #D4C4AB;
+  --color-secondary-400: #B8A58C;
+  --color-secondary-500: #8C7A65;
+  --color-secondary-600: #6B5D4F;
+  --color-secondary-700: #4A4037;
+  --color-secondary-800: #2E2721;
+  --color-secondary-900: #1A1510;
+
+  /* Accent — Gold */
+  --color-accent-400: #F0A83E;
+  --color-accent-500: #D48C1A;
+  --color-accent-600: #B07114;
+
+  /* Module Accents */
+  --color-life-coaching: #4A9E7B;
+  --color-career: #5B6FB8;
+  --color-communication: #D4726A;
+  --color-habits: #D4933C;
+  --color-journaling: #4A9E9E;
+  --color-goals: #8B6BAE;
+  --color-finance: #3D8B5E;
+  --color-wellness: #C4728C;
+
+  /* Fonts */
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    @apply bg-secondary-50 text-secondary-500 font-body antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  .dark body,
+  .dark html {
+    @apply bg-secondary-900 text-secondary-300;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+
+  .animate-fade-in-up-delayed {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out 0.2s forwards;
+  }
+
+  .animate-fade-in-up-delayed-more {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out 0.4s forwards;
+  }
+
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+  }
+
+  .animate-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
