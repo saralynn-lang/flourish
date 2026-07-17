@@ -365,53 +365,58 @@ function Home() {
           <div className="animate-on-scroll mx-auto max-w-2xl text-center">
             <span className="text-sm font-semibold uppercase tracking-widest text-primary-500 dark:text-primary-300">Pricing</span>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-secondary-700 dark:text-secondary-200 sm:text-4xl">
-              Simple, transparent pricing
+              Start free, upgrade when you're ready
             </h2>
             <p className="mt-4 text-lg text-secondary-500 dark:text-secondary-400">
-              Start with a free 14-day trial. No credit card required.
+              No credit card required. No hidden fees.
             </p>
           </div>
           <div className="mt-16 grid gap-8 lg:grid-cols-2 lg:max-w-3xl lg:mx-auto">
-            {/* Core */}
+            {/* Free */}
             <div className="animate-on-scroll rounded-2xl border border-secondary-200 bg-white p-8 shadow-sm dark:border-secondary-700 dark:bg-secondary-800">
-              <h3 className="font-display text-xl font-semibold text-secondary-700 dark:text-secondary-200">Core</h3>
+              <h3 className="font-display text-xl font-semibold text-secondary-700 dark:text-secondary-200">Free</h3>
               <div className="mt-4 flex items-baseline gap-1">
-                <span className="font-display text-4xl font-bold text-secondary-700 dark:text-secondary-200">$19</span>
-                <span className="text-secondary-400">/month</span>
+                <span className="font-display text-4xl font-bold text-secondary-700 dark:text-secondary-200">$0</span>
+                <span className="text-secondary-400">/forever</span>
               </div>
-              <p className="mt-3 text-sm text-secondary-500">Everything you need to start flourishing.</p>
+              <p className="mt-3 text-sm text-secondary-500">Get started with the basics.</p>
               <ul className="mt-6 space-y-3">
-                {["AI Life & Career Coach", "Journaling & Mood Tracking", "Habit Builder", "Goal Setting", "Basic Analytics"].map((f) => (
+                {["Journaling & Mood Tracking", "Habit Builder", "Goal Setting", "Mood Calendar"].map((f) => (
                   <li key={f} className="flex items-start gap-3 text-sm text-secondary-600 dark:text-secondary-300">
-                    <svg className="mt-0.5 h-4 w-4 flex-shrink-0 text-primary-500" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg>
+                    <svg className="mt-0.5 h-4 w-4 flex-shrink-0 text-secondary-400" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg>
                     {f}
                   </li>
                 ))}
               </ul>
-              <a href="#cta" className="mt-8 flex w-full items-center justify-center rounded-full border border-secondary-300 bg-white px-6 py-3 text-sm font-semibold text-secondary-700 hover:bg-secondary-50 transition-colors dark:border-secondary-600 dark:bg-secondary-800 dark:text-secondary-200 dark:hover:bg-secondary-700">
-                Start Free Trial
+              <a href="/signup" className="mt-8 flex w-full items-center justify-center rounded-full border border-secondary-300 bg-white px-6 py-3 text-sm font-semibold text-secondary-700 hover:bg-secondary-50 transition-colors dark:border-secondary-600 dark:bg-secondary-800 dark:text-secondary-200 dark:hover:bg-secondary-700">
+                Get Started Free
               </a>
             </div>
 
             {/* Premium */}
             <div className="animate-on-scroll relative rounded-2xl border-2 border-primary-300 bg-white p-8 shadow-lg dark:bg-secondary-800">
-              <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-accent-500 px-4 py-1 text-xs font-semibold text-white">MOST POPULAR</div>
+              <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-accent-500 px-4 py-1 text-xs font-semibold text-white">RECOMMENDED</div>
               <h3 className="font-display text-xl font-semibold text-secondary-700 dark:text-secondary-200">Premium</h3>
               <div className="mt-4 flex items-baseline gap-1">
                 <span className="font-display text-4xl font-bold text-secondary-700 dark:text-secondary-200">$29</span>
-                <span className="text-secondary-400">/month</span>
+                <span className="text-secondary-400">/year</span>
               </div>
-              <p className="mt-3 text-sm text-secondary-500">For those who want the full Flourish experience.</p>
+              <p className="mt-3 text-sm text-secondary-500">Everything in one place. About $2.42/month.</p>
               <ul className="mt-6 space-y-3">
-                {["Everything in Core", "Financial Planning Module", "Calendar Integration", "Advanced Analytics & Insights", "Priority AI Responses", "Custom Coach Tone Profiles"].map((f) => (
+                {["Everything in Free", "AI Life & Career Coach", "Communication Coach", "Financial Planning", "Advanced Analytics", "Priority AI Responses"].map((f) => (
                   <li key={f} className="flex items-start gap-3 text-sm text-secondary-600 dark:text-secondary-300">
                     <svg className="mt-0.5 h-4 w-4 flex-shrink-0 text-primary-500" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg>
                     {f}
                   </li>
                 ))}
               </ul>
-              <a href="#cta" className="mt-8 flex w-full items-center justify-center rounded-full bg-primary-500 px-6 py-3 text-sm font-semibold text-white shadow-md shadow-primary-500/20 hover:bg-primary-600 transition-all">
-                Start Free Trial
+              <a
+                href="https://buy.stripe.com/6oU8wPdWMdla6tngHx5AQ02"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-8 flex w-full items-center justify-center rounded-full bg-primary-500 px-6 py-3 text-sm font-semibold text-white shadow-md shadow-primary-500/20 hover:bg-primary-600 transition-all"
+              >
+                Buy Premium — $29/year
               </a>
             </div>
           </div>
